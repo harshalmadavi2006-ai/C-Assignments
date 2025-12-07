@@ -1,0 +1,143 @@
+01_store_display_student.c
+
+Harshal Madavi - 125113024
+Enter roll number: 101
+Enter name: Harshal Madavi
+Enter marks: 95.5
+
+Student Details:
+Roll: 101
+Name: Harshal Madavi
+Marks: 95.50
+
+---
+
+02_highest_marks.c
+
+Harshal Madavi - 125113024
+Enter number of students: 3
+Enter details for student 1:
+Roll: 101
+Name: Alice
+Marks: 85
+Enter details for student 2:
+Roll: 102
+Name: Bob
+Marks: 92
+Enter details for student 3:
+Roll: 103
+Name: Charlie
+Marks: 88
+
+Student with highest marks:
+Roll: 102, Name: Bob, Marks: 92.00
+
+---
+
+03_books_above_500.c
+
+Harshal Madavi - 125113024
+Enter number of books: 3
+Enter details for book 1:
+Title: DataStructures
+Author: Cormen
+Price: 850
+Enter details for book 2:
+Title: CProgramming
+Author: Kernighan
+Price: 450
+Enter details for book 3:
+Title: Algorithms
+Author: Sedgewick
+Price: 650
+
+Books priced above 500:
+Title: DataStructures, Author: Cormen, Price: 850.00
+Title: Algorithms, Author: Sedgewick, Price: 650.00
+
+---
+
+04_average_marks.c
+
+Harshal Madavi - 125113024
+Enter number of students: 3
+Enter details for student 1:
+Roll: 101
+Name: Harshal Madavi
+Marks: 95
+Enter details for student 2:
+Roll: 102
+Name: Priya
+Marks: 87
+Enter details for student 3:
+Roll: 103
+Name: Raj
+Marks: 91
+Average marks = 91.00
+
+---
+
+05_gross_salary.c
+
+Harshal Madavi - 125113024
+Enter employee name: Harshal Madavi
+Enter basic salary: 50000
+
+Employee Details:
+Name: Harshal Madavi
+Basic: 50000.00
+DA: 20000.00
+HRA: 10000.00
+Gross Salary: 80000.00
+
+---
+
+06_structure_function_argument.c
+
+Harshal Madavi - 125113024
+Enter employee ID: 001
+Enter employee name: Harshal Madavi
+Enter salary: 75000
+
+Employee Details:
+ID: 1
+Name: Harshal Madavi
+Salary: 75000.00
+
+---
+
+07_nested_structure_date.c
+
+Harshal Madavi - 125113024
+Enter roll number: 125113024
+Enter name: Harshal Madavi
+Enter date of birth (dd mm yyyy): 15 08 2003
+
+Student Details:
+Roll: 125113024
+Name: Harshal Madavi
+Date of Birth: 15/8/2003
+
+---
+
+08_sort_by_roll.c
+
+Harshal Madavi - 125113024
+Enter number of students: 3
+Enter details for student 1:
+Roll: 103
+Name: Charlie
+Marks: 85
+Enter details for student 2:
+Roll: 101
+Name: Alice
+Marks: 90
+Enter details for student 3:
+Roll: 102
+Name: Bob
+Marks: 88
+
+Students sorted by roll number:
+Roll: 101, Name: Alice, Marks: 90.00
+Roll: 102, Name: Bob, Marks: 88.00
+Roll: 103, Name: Charlie, Marks: 85.00
